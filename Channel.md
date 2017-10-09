@@ -8,6 +8,8 @@ Channels will automatically form connections based on how they are placed by the
 * If placed on another channel, the channels will connect so fluid flows into the other channel. Sneaking will also reverse this, so it flows into the newly placed channel.
     * If placed on another channel above or below, the two channels will connect so fluid flows downwards regardless of which one was clicked.
 
+Additionally, if a tank is placed next to a channel, the channel will automatically set to output into that tank. It can be configured back to no connection after placing.
+
 ## Configuring
 
 After placing channels, they can be configured in world by right clicking on the sides. Channels sides have three directions as follows, which will be toggled in that order (sneaking will go in reverse order):
