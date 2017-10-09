@@ -20,4 +20,6 @@ To toggle the channel flowing downwards, simply click the center of the channel 
 
 ## Mechanics
 
+Channels will not extract fluids from a block, requiring a [[faucet]] to fill them instead. One they have fluid, they will attempt to pour it into any connected tanks.
+
 If a channel can flow downwards, it will prioritize that direction. Otherwise it will try flowing on all sides set to output, splitting the fluid between each side. Channels can only contain one fluid, and will not attempt to fill a tank or channel which has a different fluid type.
