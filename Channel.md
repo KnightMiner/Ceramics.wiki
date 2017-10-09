@@ -18,7 +18,7 @@ After placing channels, they can be configured in world by right clicking on the
 
 To toggle the channel flowing downwards, simply click the center of the channel on the top or bottom. Clicking the sides will toggle the side instead.
 
-## Mechanics
+## Flowing
 
 Channels will not extract fluids from a block, requiring a [[faucet]] to fill them instead. One they have fluid, they will attempt to pour it into any connected tanks.
 
