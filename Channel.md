@@ -18,7 +18,9 @@ After placing channels, they can be configured in world by right clicking on the
 * Out: the channel will flow outwards on that side.
 * In: the channel will accept flow inwards on that side.
 
-To toggle the channel flowing downwards, simply click the center of the channel on the top or bottom. Clicking the sides will toggle the side instead.
+To toggle the channel flowing downwards, simply click the center of the channel on the top or bottom. Clicking the sides will additionally toggle the center if the side clicked cannot connect.
+
+Channels can also be controlled by redstone, where powering the channel will enable the downwards flow and depowering will disable it. Channels can still be clicked to override the redstone behavior.
 
 ## Flowing
 
