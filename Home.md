@@ -1,1 +1,1 @@
-Welcome to the Ceramics wiki!
+Welcome to the Ceramics wiki! For the most part this wiki is limited to a technical overview of some of the blocks and items in Ceramics to keep things more up to date. For more information, check out Ceramics on [the official FTB wiki](https://ftb.gamepedia.com/Ceramics).
